@@ -69660,7 +69660,7 @@ DFERCO20261222-02AGG,2026-12-22 02:00:00,ERCO,"Electric Reliability Council of T
 DFERCO20261222-03AGG,2026-12-22 03:00:00,ERCO,"Electric Reliability Council of Texas, Inc.",53102,,,,,,,,
 DFERCO20261222-04AGG,2026-12-22 04:00:00,ERCO,"Electric Reliability Council of Texas, Inc.",52126,,,,,,,,
 DFERCO20261222-05AGG,2026-12-22 05:00:00,ERCO,"Electric Reliability Council of Texas, Inc.",50509,,,,,,,,
-DFERCO20261222-06AGG,2026-12-22 06:00:00,ERCO,"Electric Reliability Council of Texas, Inc.",47977,,,,,,,,
+DFERCO20261222-06AGG,2026-12-22 06:00:00,ERCO,"Electric Reliability Council of Texas, Inc.",48335,,,,,,,,
 DFMISO20230101-00AGG,2023-01-01 00:00:00,MISO,"Midcontinent Independent System Operator, Inc.",70159,21693,11167,7638,1,26715,1106,,1136
 DFMISO20230101-01AGG,2023-01-01 01:00:00,MISO,"Midcontinent Independent System Operator, Inc.",69592,21038,11172,8103,0,25653,1144,,1145
 DFMISO20230101-02AGG,2023-01-01 02:00:00,MISO,"Midcontinent Independent System Operator, Inc.",68133,19755,11175,9075,1,23788,1158,,1164
@@ -104489,9 +104489,9 @@ DFMISO20261222-00AGG,2026-12-22 00:00:00,MISO,"Midcontinent Independent System O
 DFMISO20261222-01AGG,2026-12-22 01:00:00,MISO,"Midcontinent Independent System Operator, Inc.",82736,,,,,,,,
 DFMISO20261222-02AGG,2026-12-22 02:00:00,MISO,"Midcontinent Independent System Operator, Inc.",81840,,,,,,,,
 DFMISO20261222-03AGG,2026-12-22 03:00:00,MISO,"Midcontinent Independent System Operator, Inc.",80216,,,,,,,,
-DFMISO20261222-04AGG,2026-12-22 04:00:00,MISO,"Midcontinent Independent System Operator, Inc.",77226,,,,,,,,
-DFMISO20261222-05AGG,2026-12-22 05:00:00,MISO,"Midcontinent Independent System Operator, Inc.",74309,,,,,,,,
-DFMISO20261222-06AGG,2026-12-22 06:00:00,MISO,"Midcontinent Independent System Operator, Inc.",71693,,,,,,,,
+DFMISO20261222-04AGG,2026-12-22 04:00:00,MISO,"Midcontinent Independent System Operator, Inc.",77722,,,,,,,,
+DFMISO20261222-05AGG,2026-12-22 05:00:00,MISO,"Midcontinent Independent System Operator, Inc.",74495,,,,,,,,
+DFMISO20261222-06AGG,2026-12-22 06:00:00,MISO,"Midcontinent Independent System Operator, Inc.",74495,,,,,,,,
 DFPJM20230101-00AGG,2023-01-01 00:00:00,PJM,"PJM Interconnection, LLC",88145,35204,33947,3956,10,12856,2477,182,952
 DFPJM20230101-01AGG,2023-01-01 01:00:00,PJM,"PJM Interconnection, LLC",85805,32984,33952,5187,8,12318,2155,195,947
 DFPJM20230101-02AGG,2023-01-01 02:00:00,PJM,"PJM Interconnection, LLC",83630,31201,33954,5233,8,11954,2095,214,842
@@ -174152,4 +174152,4 @@ DFSWPP20261222-02AGG,2026-12-22 02:00:00,SWPP,Southwest Power Pool,34576,,,,,,,,
 DFSWPP20261222-03AGG,2026-12-22 03:00:00,SWPP,Southwest Power Pool,34138,,,,,,,,
 DFSWPP20261222-04AGG,2026-12-22 04:00:00,SWPP,Southwest Power Pool,33434,,,,,,,,
 DFSWPP20261222-05AGG,2026-12-22 05:00:00,SWPP,Southwest Power Pool,32414,,,,,,,,
-DFSWPP20261222-06AGG,2026-12-22 06:00:00,SWPP,Southwest Power Pool,34581,,,,,,,,
+DFSWPP20261222-06AGG,2026-12-22 06:00:00,SWPP,Southwest Power Pool,31363,,,,,,,,
